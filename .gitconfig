@@ -3,13 +3,13 @@
     email = 
 
 [diff]
-    tool = nvimdiff
+    tool = nvim_difftool
 
 [difftool]
     prompt = true
 
-[difftool "nvimdiff"]
-    cmd = "nvim -d \"$LOCAL\" \"$REMOTE\""
+[difftool "nvim_difftool"]
+    cmd = "nvim -c \"DiffTool $LOCAL $REMOTE\"
 
 [merge]
     tool = "nvim"

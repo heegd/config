@@ -2,12 +2,12 @@
 
 - Bash or Zsh
 - [Monaspice Nerd Font](https://www.nerdfonts.com/)
-- [Wezterm](https://wezfurlong.org/wezterm/index.html) or [Ghostty](https://ghostty.org/)
+- [Ghostty](https://ghostty.org/)
 - [ripgrep](https://github.com/BurntSushi/ripgrep)
 - [fzf](https://github.com/junegunn/fzf)
 - [tmux](https://github.com/tmux/tmux/wiki)
 - [Starship Prompt](https://starship.rs/)
-- [Neovim](https://neovim.io/) Version 0.11
+- [Neovim](https://neovim.io/) Version 0.12
 
 ## Setup
 
@@ -46,7 +46,7 @@ They will be activated in `.zshrc` or `.bashrc`.
 
 ### Neovim
 
-1. Start Neovim and run `:Lazy restore` to install plugins.
+1. Start Neovim to install plugins.
 2. Install LSPs, Linters, and Formatters with `:Mason`
     - `pyright`
     - `black`

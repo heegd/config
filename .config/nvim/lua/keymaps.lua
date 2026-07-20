@@ -1,7 +1,10 @@
 local keymap = vim.keymap
 
--- https://www.reddit.com/r/neovim/comments/1h6k12y/override_or_delete_original_filetypevim_mappings/
-vim.g.no_python_maps = 1 -- Disable built-in python mappings
+vim.g.no_python_maps = 1
+--
+-- Leader key
+vim.g.mapleader = " "
+vim.g.maplocalleader = " "
 
 -- Common
 keymap.set("n", "<leader>q", ":q<cr>", { desc = "Quit" })
@@ -45,12 +48,3 @@ end, { noremap = true, silent = true, desc = "Diagnostics prev" })
 keymap.set("n", "]d", function()
   vim.diagnostic.jump({ count = 1, float = true })
 end, { noremap = true, silent = true, desc = "Diagnostics next" })
-
--- Lsp
-keymap.set("n", "gr", "<NOP>")
-keymap.set("n", "grn", vim.lsp.buf.rename, { noremap = true, silent = true, desc = "LSP Rename" })
-keymap.set("n", "gra", vim.lsp.buf.code_action, { noremap = true, silent = true, desc = "LSP Code Action" })
-keymap.set("n", "grr", vim.lsp.buf.references, { noremap = true, silent = true, desc = "LSP References" })
-keymap.set("n", "gri", vim.lsp.buf.implementation, { noremap = true, silent = true, desc = "LSP Implementation" })
-keymap.set("n", "gO", vim.lsp.buf.document_symbol, { noremap = true, silent = true, desc = "LSP Document Symbol" })
-keymap.set("i", "<C-S>", vim.lsp.buf.signature_help, { noremap = true, silent = true, desc = "LSP Signature Help" })
