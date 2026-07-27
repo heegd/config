@@ -1,4 +1,3 @@
-vim.opt.autocomplete = true
 vim.opt.clipboard = vim.opt.clipboard + "unnamedplus"
 vim.opt.completeopt = { "menu", "menuone", "noselect", "popup" }
 vim.opt.confirm = true
@@ -64,11 +63,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
     if client and client:supports_method("textDocument/completion") then
       vim.lsp.completion.enable(true, client.id, args.buf, { autotrigger = true })
     end
-  end,
-})
 
-vim.api.nvim_create_autocmd("LspAttach", {
-  callback = function(args)
     local bufnr = args.buf
     local map = function(mode, lhs, rhs, desc)
       vim.keymap.set(mode, lhs, rhs, { buffer = bufnr, desc = desc })

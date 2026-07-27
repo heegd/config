@@ -26,6 +26,12 @@ vim.pack.add({
   "https://github.com/mfussenegger/nvim-lint",
   "https://github.com/lukas-reineke/indent-blankline.nvim",
   "https://github.com/windwp/nvim-autopairs",
+  "https://github.com/nvim-lualine/lualine.nvim",
+  "https://github.com/saghen/blink.cmp",
+  {
+    src = "https://github.com/saghen/blink.cmp",
+    version = vim.version.range("^1"),
+  },
   "https://github.com/heegd/read-cmd.nvim",
 })
 
@@ -40,4 +46,5 @@ require("plugin_config.oil")
 require("plugin_config.conform")
 require("plugin_config.nvim-lint")
 require("plugin_config.indent-blankline")
-require("plugin_config.nvim-autopairs")
+require("plugin_config.lualine")
+require("plugin_config.blink")
